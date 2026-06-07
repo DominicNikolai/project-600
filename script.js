@@ -14,10 +14,12 @@ class RockerSwitch {
   get temperatureScale() {
     return this._temperatureScale;
   }
+  
   set temperatureScale(value) {
     this._temperatureScale = value;
     this.button?.setAttribute('aria-labelledby', this._temperatureScale);
   }
+
   temperatureScaleToggle() {
     this.temperatureScale = this.temperatureScale === 'c' ? 'f' : 'c';
   }
